@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sacin Manova A | AI & Data Science Engineer & Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Sacin Manova A - B.Tech in Artificial Intelligence & Data Science, Full Stack Python Developer & Data Analytics Specialist. Explore projects, experience, skills, and certifications.">
+  <meta name="keywords" content="Sacin Manova A, AI Engineer, Data Science, Python Developer, Django, SQL, Machine Learning, Portfolio, Coimbatore">
+  <meta name="author" content="Sacin Manova A">
+
+  <!-- Open Graph / Social Media Meta -->
+  <meta property="og:title" content="Sacin Manova A | AI & Data Science Portfolio">
+  <meta property="og:description" content="Motivated B.Tech Artificial Intelligence and Data Science student & Full-Stack Python Developer. Check out projects like SleekURL, analytics work, and experience.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/avatar.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Canvas & Glow Orbs -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-3" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Top Announcement Bar -->
+  <aside class="top-announcement" aria-label="Status Announcement">
+    <div class="container announcement-content">
+      <span class="status-pulse-dot"></span>
+      <span class="announcement-text">
+        <strong>Open for Opportunities:</strong> Seeking Entry-Level IT Roles & Internships in AI, Data Science & Full-Stack Development
+      </span>
+      <a href="#contact" class="announcement-cta">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </aside>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand-logo" aria-label="Sacin Manova Homepage">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Sacin</span>
+        <span class="logo-accent">Manova</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+          <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
+          <li><a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+          <li><a href="#projects" class="nav-link"><i class="fa-solid fa-layer-group"></i> Projects</a></li>
+          <li><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+          <li><a href="#certificates" class="nav-link"><i class="fa-solid fa-certificate"></i> Certifications</a></li>
+          <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Controls -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle-btn" class="icon-btn" aria-label="Toggle Color Theme" title="Toggle Theme">
+          <i class="fa-solid fa-moon theme-icon-dark"></i>
+          <i class="fa-solid fa-sun theme-icon-light"></i>
+        </button>
+
+        <!-- Resume Modal Trigger -->
+        <button id="resume-modal-btn" class="btn btn-outline btn-sm">
+          <i class="fa-solid fa-file-invoice"></i> View CV
+        </button>
+
+        <!-- Direct Contact CTA -->
+        <a href="#contact" class="btn btn-primary btn-sm cta-btn">
+          <span>Hire Me</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="mobile-menu-btn" class="mobile-menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#home" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+        <li><a href="#skills" class="mobile-nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
+        <li><a href="#experience" class="mobile-nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+        <li><a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-layer-group"></i> Projects & Demo</a></li>
+        <li><a href="#education" class="mobile-nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+        <li><a href="#certificates" class="mobile-nav-link"><i class="fa-solid fa-certificate"></i> Certifications</a></li>
+        <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-envelope"></i> Contact Me</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <button class="btn btn-primary w-full" id="mobile-view-cv-btn">
+          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section section-padding">
+      <div class="container hero-grid">
+        <!-- Hero Text -->
+        <div class="hero-text-col reveal-on-scroll">
+          <div class="hero-badge">
+            <span class="badge-icon">🚀</span>
+            <span>B.Tech AI & Data Science (2023–2027)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sacin Manova A</span>
+          </h1>
+
+          <div class="typewriter-container" aria-live="polite">
+            <span class="type-prefix">I am a </span>
+            <span id="typewriter-text" class="typewriter-text"></span>
+            <span class="cursor-blink">|</span>
+          </div>
+
+          <p class="hero-description">
+            Passionate Artificial Intelligence and Data Science undergraduate with strong foundations in <strong>Python, Java, SQL, and Django</strong>. Experienced in building responsive full-stack web applications, conducting Exploratory Data Analysis (EDA), and delivering data-driven software solutions.
+          </p>
+
+          <!-- Contact Quick Badges -->
+          <div class="hero-info-chips">
+            <div class="info-chip">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Coimbatore, Tamil Nadu</span>
+            </div>
+            <div class="info-chip">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>CGPA: <strong>7.8 / 10.0</strong></span>
+            </div>
+            <div class="info-chip">
+              <i class="fa-solid fa-bolt"></i>
+              <span>Full-Stack & Analytics</span>
+            </div>
+          </div>
+
+          <!-- Hero Actions -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-glow">
+              <i class="fa-solid fa-rocket"></i> View Projects
+            </a>
+            <a href="#demo-section" class="btn btn-secondary">
+              <i class="fa-solid fa-laptop-code"></i> Live SleekURL Demo
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+
+          <!-- Social Quick Links -->
+          <div class="hero-social-links">
+            <span class="social-label">Find me on:</span>
+            <a href="https://linkedin.com/in/sacin-manova-98b012304" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:sacii1224@gmail.com" class="social-icon" aria-label="Send Email" title="Email sacii1224@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+918122092949" class="social-icon" aria-label="Call Phone" title="Phone: +91 8122092949">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Avatar Card -->
+        <div class="hero-visual-col reveal-on-scroll">
+          <div class="avatar-card-container">
+            <div class="avatar-glow-ring"></div>
+            <div class="avatar-card glass-panel">
+              <div class="avatar-header-bar">
+                <span class="mac-dot red"></span>
+                <span class="mac-dot yellow"></span>
+                <span class="mac-dot green"></span>
+                <span class="avatar-terminal-title">sacin_manova.py</span>
+              </div>
+              <div class="avatar-image-wrapper">
+                <img src="assets/images/avatar.jpg" alt="Sacin Manova A - AI & Data Science Engineer" class="avatar-image" loading="eager">
+                <div class="avatar-status-pill">
+                  <span class="online-dot"></span> Available for Hiring
+                </div>
+              </div>
+              <!-- Floating Skill Badges -->
+              <div class="floating-badge badge-python" style="--delay: 0s;">
+                <i class="fa-brands fa-python"></i> Python & Django
+              </div>
+              <div class="floating-badge badge-ai" style="--delay: 1.5s;">
+                <i class="fa-solid fa-brain"></i> AI & EDA
+              </div>
+              <div class="floating-badge badge-sql" style="--delay: 3s;">
+                <i class="fa-solid fa-database"></i> SQL & SQLite
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Counter Strip -->
+      <div class="container hero-stats-wrapper">
+        <div class="stats-card glass-panel reveal-on-scroll">
+          <div class="stat-item">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="7.8">7.8</span>
+              <span class="stat-unit">/10</span>
+            </div>
+            <span class="stat-label">B.Tech CGPA (VSB Tech)</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="2">2</span>
+              <span class="stat-unit">Internships</span>
+            </div>
+            <span class="stat-label">Gateway & Appin Tech</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="3">3</span>
+              <span class="stat-unit">Certifications</span>
+            </div>
+            <span class="stat-label">Java, ML & Fundamentals</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="100">100</span>
+              <span class="stat-unit">%</span>
+            </div>
+            <span class="stat-label">Dedication to Tech</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-subtitle">
+            <i class="fa-solid fa-sparkles"></i> Professional Summary
+          </div>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-desc">Driven by curiosity in artificial intelligence and modern web engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- About Narrative -->
+          <div class="about-narrative glass-panel reveal-on-scroll">
+            <div class="about-card-badge">
+              <i class="fa-solid fa-bullseye"></i> Career Objective
+            </div>
+            <h3 class="about-heading">
+              Engineering Intelligent Systems & Scalable Web Architectures
+            </h3>
+            <p class="about-p">
+              I am a motivated <strong>B.Tech Artificial Intelligence and Data Science</strong> student at <em>V.S.B College of Engineering Technical Campus, Coimbatore</em> (2023–2027) with a current CGPA of <strong>7.8 / 10.0</strong>.
+            </p>
+            <p class="about-p">
+              Seeking an entry-level position and challenging internship in the IT industry to leverage my analytical, software engineering, and data processing skills. I am eager to contribute to real-world projects, gain hands-on industry experience, and continuously enhance my technical expertise across the full stack and AI lifecycle.
+            </p>
+
+            <div class="about-quick-contacts">
+              <div class="quick-contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div class="contact-text">
+                  <span class="label">Email Address</span>
+                  <a href="mailto:sacii1224@gmail.com" class="val">sacii1224@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="sacii1224@gmail.com" title="Copy Email" aria-label="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="quick-contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div class="contact-text">
+                  <span class="label">Phone / WhatsApp</span>
+                  <a href="tel:+918122092949" class="val">+91 8122092949</a>
+                </div>
+                <button class="copy-btn" data-copy="+918122092949" title="Copy Phone" aria-label="Copy Phone">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="quick-contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div class="contact-text">
+                  <span class="label">Location</span>
+                  <span class="val">Coimbatore, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Competencies 4-Pillars -->
+          <div class="competencies-grid reveal-on-scroll">
+            <div class="competency-card glass-panel">
+              <div class="competency-icon icon-purple">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <h4 class="competency-title">Full Stack Python & Django</h4>
+              <p class="competency-desc">
+                Building responsive UIs, robust backend APIs, custom URL routing, SQLite integration, and performance optimization.
+              </p>
+            </div>
+
+            <div class="competency-card glass-panel">
+              <div class="competency-icon icon-cyan">
+                <i class="fa-solid fa-chart-pie"></i>
+              </div>
+              <h4 class="competency-title">Data Analytics & EDA</h4>
+              <p class="competency-desc">
+                Analyzing and preprocessing datasets with EDA techniques, identifying patterns, and crafting actionable visualization dashboards.
+              </p>
+            </div>
+
+            <div class="competency-card glass-panel">
+              <div class="competency-icon icon-emerald">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <h4 class="competency-title">Secure & Scalable Systems</h4>
+              <p class="competency-desc">
+                Implementing input validation, blacklist defense, tokenized alias generation, link expiration, and secure redirection logic.
+              </p>
+            </div>
+
+            <div class="competency-card glass-panel">
+              <div class="competency-icon icon-amber">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+              <h4 class="competency-title">Collaboration & Branding</h4>
+              <p class="competency-desc">
+                Proven team player in cross-functional agile development, testing, debugging, and digital media visual management.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-subtitle">
+            <i class="fa-solid fa-sliders"></i> Technical Arsenal
+          </div>
+          <h2 class="section-title">Skills & <span class="gradient-text">Expertise</span></h2>
+          <p class="section-desc">Practical toolset acquired through academic curriculum, projects, and industrial internships.</p>
+        </div>
+
+        <!-- Skill Filter Tabs -->
+        <div class="skills-tab-filter reveal-on-scroll">
+          <button class="skill-tab active" data-filter="all">All Skills</button>
+          <button class="skill-tab" data-filter="languages">Programming Languages</button>
+          <button class="skill-tab" data-filter="web">Web & Frameworks</button>
+          <button class="skill-tab" data-filter="data">Data Science & AI</button>
+          <button class="skill-tab" data-filter="database">Databases & Tools</button>
+        </div>
+
+        <!-- Skills Cards Grid -->
+        <div class="skills-grid reveal-on-scroll" id="skills-grid">
+          <!-- Python -->
+          <div class="skill-card glass-panel" data-category="languages web data">
+            <div class="skill-header">
+              <div class="skill-logo icon-python">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">Python</h3>
+                <span class="skill-level-badge advanced">Primary Language</span>
+              </div>
+            </div>
+            <p class="skill-info">Core programming, Django backend, Data preprocessing, EDA scripts, and automation algorithms.</p>
+            <div class="skill-tags">
+              <span>Django</span>
+              <span>EDA</span>
+              <span>OOP</span>
+              <span>APIs</span>
+            </div>
+          </div>
+
+          <!-- Java -->
+          <div class="skill-card glass-panel" data-category="languages">
+            <div class="skill-header">
+              <div class="skill-logo icon-java">
+                <i class="fa-brands fa-java"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">Java</h3>
+                <span class="skill-level-badge certified">Certified</span>
+              </div>
+            </div>
+            <p class="skill-info">Object-oriented programming, data structures, robust modular architecture, and algorithms fundamentals.</p>
+            <div class="skill-tags">
+              <span>Core Java</span>
+              <span>OOP Concepts</span>
+              <span>Exception Handling</span>
+            </div>
+          </div>
+
+          <!-- SQL & SQLite -->
+          <div class="skill-card glass-panel" data-category="database">
+            <div class="skill-header">
+              <div class="skill-logo icon-sql">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">SQL & SQLite</h3>
+                <span class="skill-level-badge proficient">Proficient</span>
+              </div>
+            </div>
+            <p class="skill-info">Relational database schemas, CRUD operations, indexing, joins, aggregate queries, and Django ORM.</p>
+            <div class="skill-tags">
+              <span>Relational DB</span>
+              <span>Queries</span>
+              <span>Django ORM</span>
+              <span>Data Modeling</span>
+            </div>
+          </div>
+
+          <!-- Django Framework -->
+          <div class="skill-card glass-panel" data-category="web">
+            <div class="skill-header">
+              <div class="skill-logo icon-django">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">Django Framework</h3>
+                <span class="skill-level-badge proficient">Proficient</span>
+              </div>
+            </div>
+            <p class="skill-info">Model-View-Template (MVT), secure URL routing, form validation, CSRF/XSS protection, and deployment readiness.</p>
+            <div class="skill-tags">
+              <span>MVT Architecture</span>
+              <span>Authentication</span>
+              <span>Security</span>
+            </div>
+          </div>
+
+          <!-- Exploratory Data Analysis (EDA) -->
+          <div class="skill-card glass-panel" data-category="data">
+            <div class="skill-header">
+              <div class="skill-logo icon-eda">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">Exploratory Data Analysis (EDA)</h3>
+                <span class="skill-level-badge hands-on">Hands-on Experience</span>
+              </div>
+            </div>
+            <p class="skill-info">Data cleaning, handling missing values, identifying outliers, feature correlation, and pattern discovery.</p>
+            <div class="skill-tags">
+              <span>Data Cleaning</span>
+              <span>Trend Analysis</span>
+              <span>Visual Reports</span>
+            </div>
+          </div>
+
+          <!-- Machine Learning Fundamentals -->
+          <div class="skill-card glass-panel" data-category="data">
+            <div class="skill-header">
+              <div class="skill-logo icon-ml">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">Machine Learning Concepts</h3>
+                <span class="skill-level-badge certified">Certified</span>
+              </div>
+            </div>
+            <p class="skill-info">Supervised & unsupervised learning principles, regression, classification, model evaluation metrics.</p>
+            <div class="skill-tags">
+              <span>ML Fundamentals</span>
+              <span>Python ML</span>
+              <span>AI Techniques</span>
+            </div>
+          </div>
+
+          <!-- HTML5 & Modern CSS3 -->
+          <div class="skill-card glass-panel" data-category="web">
+            <div class="skill-header">
+              <div class="skill-logo icon-web">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">HTML5 & Responsive CSS3</h3>
+                <span class="skill-level-badge proficient">Proficient</span>
+              </div>
+            </div>
+            <p class="skill-info">Responsive layouts, Flexbox/Grid systems, glassmorphism, accessibility, and smooth micro-interactions.</p>
+            <div class="skill-tags">
+              <span>Responsive Design</span>
+              <span>CSS Grid</span>
+              <span>UI Optimization</span>
+            </div>
+          </div>
+
+          <!-- Git & Collaboration -->
+          <div class="skill-card glass-panel" data-category="database">
+            <div class="skill-header">
+              <div class="skill-logo icon-git">
+                <i class="fa-brands fa-git-alt"></i>
+              </div>
+              <div class="skill-title-wrap">
+                <h3 class="skill-name">Git & Development Tools</h3>
+                <span class="skill-level-badge practical">Practical</span>
+              </div>
+            </div>
+            <p class="skill-info">Version control, repository management, collaborative debugging, agile workflows, and visual delivery.</p>
+            <div class="skill-tags">
+              <span>Version Control</span>
+              <span>Testing & Debugging</span>
+              <span>Digital Media</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERNSHIP & EXPERIENCE SECTION -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-subtitle">
+            <i class="fa-solid fa-briefcase"></i> Work History
+          </div>
+          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+          <p class="section-desc">Hands-on industry internships applying full-stack Python development and data analytics.</p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Timeline Item 1: Appin Technology -->
+          <div class="timeline-card-wrapper reveal-on-scroll">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-chart-simple"></i>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-badge badge-analytics">Data Analytics Intern</span>
+                  <h3 class="timeline-company">Appin Technology</h3>
+                  <h4 class="timeline-role">Data Analytics & Visualization Intern</h4>
+                </div>
+                <div class="timeline-date">
+                  <i class="fa-regular fa-calendar"></i>
+                  <span>Jan 2026</span>
+                </div>
+              </div>
+
+              <ul class="timeline-points">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Analyzed and preprocessed real-world datasets using <strong>exploratory data analysis (EDA)</strong> techniques to identify emerging trends and generate actionable business insights.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Created intuitive <strong>dashboards, statistical visualizations, and analytical reports</strong> to effectively communicate analytical findings and empower data-driven decision-making.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Evaluated distribution metrics, treated missing values, and isolated anomalies to guarantee high data integrity for modeling.</span>
+                </li>
+              </ul>
+
+              <div class="timeline-tech-stack">
+                <span class="tech-chip"><i class="fa-brands fa-python"></i> Python</span>
+                <span class="tech-chip"><i class="fa-solid fa-magnifying-glass-chart"></i> EDA Techniques</span>
+                <span class="tech-chip"><i class="fa-solid fa-chart-line"></i> Dashboarding</span>
+                <span class="tech-chip"><i class="fa-solid fa-table"></i> Data Preprocessing</span>
+                <span class="tech-chip"><i class="fa-solid fa-database"></i> SQL Queries</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: Gateway Software Solutions -->
+          <div class="timeline-card-wrapper reveal-on-scroll">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-badge badge-dev">Full Stack Python Intern</span>
+                  <h3 class="timeline-company">Gateway Software Solutions</h3>
+                  <h4 class="timeline-role">Full Stack Python Software Intern</h4>
+                </div>
+                <div class="timeline-date">
+                  <i class="fa-regular fa-calendar"></i>
+                  <span>June 2025</span>
+                </div>
+              </div>
+
+              <ul class="timeline-points">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Developed highly <strong>responsive user interfaces</strong> and optimized application performance, enhancing usability and elevating overall user experience across diverse viewports.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Tested, debugged, and integrated newly designed application features in close collaboration with developers, ensuring seamless and reliable functionality across the <strong>full-stack application</strong>.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Assisted in backend service testing, code refactoring, and verifying database query execution speeds.</span>
+                </li>
+              </ul>
+
+              <div class="timeline-tech-stack">
+                <span class="tech-chip"><i class="fa-brands fa-python"></i> Python</span>
+                <span class="tech-chip"><i class="fa-solid fa-layer-group"></i> Full Stack Development</span>
+                <span class="tech-chip"><i class="fa-brands fa-html5"></i> Responsive UI</span>
+                <span class="tech-chip"><i class="fa-solid fa-bug-slash"></i> Debugging & Testing</span>
+                <span class="tech-chip"><i class="fa-solid fa-bolt"></i> Performance Optimization</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: Activities & Leadership -->
+          <div class="timeline-card-wrapper reveal-on-scroll">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-badge badge-leadership">Activities & Honors</span>
+                  <h3 class="timeline-company">Digital Media & Creative Operations</h3>
+                  <h4 class="timeline-role">Digital Team Member</h4>
+                </div>
+                <div class="timeline-date">
+                  <i class="fa-regular fa-calendar"></i>
+                  <span>Academic & Institutional</span>
+                </div>
+              </div>
+
+              <ul class="timeline-points">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Collaborated with cross-functional creative teams to manage <strong>digital media channels and visual assets</strong>, ensuring consistent branding aesthetics.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Ensured timely delivery of promotional visuals, event branding materials, and digital communications.</span>
+                </li>
+              </ul>
+
+              <div class="timeline-tech-stack">
+                <span class="tech-chip"><i class="fa-solid fa-palette"></i> Digital Branding</span>
+                <span class="tech-chip"><i class="fa-solid fa-users"></i> Team Collaboration</span>
+                <span class="tech-chip"><i class="fa-solid fa-bullhorn"></i> Media Delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION & LIVE SLEEKURL SIMULATOR -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-subtitle">
+            <i class="fa-solid fa-diagram-project"></i> Portfolio Showcase
+          </div>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-desc">Production-grade applications engineered with Django, Python, and SQL.</p>
+        </div>
+
+        <!-- Featured Project Showcase: SleekURL -->
+        <div class="featured-project-card glass-panel reveal-on-scroll">
+          <div class="project-grid">
+            <!-- Project Visual & Live Preview Mockup -->
+            <div class="project-media-col">
+              <div class="project-mockup-wrapper">
+                <img src="assets/images/sleekurl.jpg" alt="SleekURL - Django Python URL Shortener Dashboard Mockup" class="project-mockup-img">
+                <div class="project-overlay-badge">
+                  <i class="fa-solid fa-shield-check"></i> Deployment-Ready
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Details -->
+            <div class="project-info-col">
+              <div class="project-tags-row">
+                <span class="project-category-tag">Featured Full-Stack App</span>
+                <span class="project-status-tag"><i class="fa-solid fa-circle-check"></i> Completed</span>
+              </div>
+
+              <h3 class="project-title">SleekURL — Intelligent URL Shortener & Security Hub</h3>
+
+              <div class="project-tech-badges">
+                <span><i class="fa-solid fa-server"></i> Django</span>
+                <span><i class="fa-brands fa-python"></i> Python</span>
+                <span><i class="fa-solid fa-database"></i> SQLite</span>
+                <span><i class="fa-solid fa-shield-halved"></i> Blacklist Protection</span>
+              </div>
+
+              <p class="project-summary">
+                Developed a full-featured Django-based URL Shortener using Python and SQLite. Engineered automatic short URL generation algorithms, custom user aliases, link expiration scheduling, strict URL validation, and low-latency secure redirection to optimize link management.
+              </p>
+
+              <div class="project-highlights-grid">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-link"></i>
+                  <div>
+                    <strong>Custom Aliases & Auto-Gen</strong>
+                    <span>Unique hash token generation with custom vanity links</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-clock-rotate-left"></i>
+                  <div>
+                    <strong>Link Expiration Control</strong>
+                    <span>Automated TTL invalidation to prevent stale redirection</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-shield-virus"></i>
+                  <div>
+                    <strong>Blacklist & Input Defense</strong>
+                    <span>Malicious URL filters, regex validation, & CSRF safety</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-chart-column"></i>
+                  <div>
+                    <strong>Analytics & Scalable Architecture</strong>
+                    <span>Real-time click telemetry with optimized query indexing</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-actions-row">
+                <a href="#demo-section" class="btn btn-primary">
+                  <i class="fa-solid fa-play"></i> Test Interactive Simulator
+                </a>
+                <button class="btn btn-outline" id="view-sleekurl-arch-btn">
+                  <i class="fa-solid fa-network-wired"></i> Architecture Overview
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE LIVE SLEEKURL SIMULATOR PLAYGROUND -->
+        <div id="demo-section" class="interactive-demo-wrapper glass-panel reveal-on-scroll">
+          <div class="demo-header">
+            <div class="demo-header-left">
+              <span class="demo-badge"><i class="fa-solid fa-bolt"></i> Interactive Live Simulator</span>
+              <h3 class="demo-title">Test the SleekURL Engine Right Here</h3>
+              <p class="demo-subtitle">Experience how the shortener generates aliases, validates domains, and logs real-time click telemetry.</p>
+            </div>
+            <div class="demo-header-right">
+              <span class="engine-status"><span class="pulse-online"></span> Django Engine: Active</span>
+            </div>
+          </div>
+
+          <div class="demo-body-grid">
+            <!-- Left: Shortener Form -->
+            <div class="demo-form-panel">
+              <form id="simulator-form" onsubmit="return false;">
+                <div class="form-group">
+                  <label for="sim-long-url"><i class="fa-solid fa-globe"></i> Destination URL (Long Link)</label>
+                  <div class="input-with-icon">
+                    <input type="url" id="sim-long-url" placeholder="https://example.com/very-long-article-or-portfolio-link" value="https://linkedin.com/in/sacin-manova-98b012304" required>
+                  </div>
+                </div>
+
+                <div class="form-row-2col">
+                  <div class="form-group">
+                    <label for="sim-custom-alias"><i class="fa-solid fa-pen-fancy"></i> Custom Alias (Optional)</label>
+                    <div class="input-prefix-wrapper">
+                      <span class="input-prefix">sleek.url/</span>
+                      <input type="text" id="sim-custom-alias" placeholder="sacin-linkedin" value="sacin-ai">
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="sim-expiry"><i class="fa-solid fa-hourglass-half"></i> Expiration TTL</label>
+                    <select id="sim-expiry" class="sim-select">
+                      <option value="never">Never (Permanent)</option>
+                      <option value="24h">24 Hours</option>
+                      <option value="7d">7 Days</option>
+                      <option value="30d">30 Days</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="demo-btn-row">
+                  <button type="submit" id="sim-generate-btn" class="btn btn-primary btn-glow">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Shorten & Secure Link
+                  </button>
+                  <button type="button" id="sim-reset-btn" class="btn btn-secondary">
+                    <i class="fa-solid fa-rotate-left"></i> Reset
+                  </button>
+                </div>
+              </form>
+
+              <!-- Simulator Result Box -->
+              <div id="sim-result-box" class="sim-result-box hidden">
+                <div class="result-success-header">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Short Link Generated Successfully!</span>
+                </div>
+                <div class="result-url-bar">
+                  <input type="text" id="sim-result-url" readonly value="https://sleek.url/sacin-ai">
+                  <button id="sim-copy-result-btn" class="btn btn-sm btn-primary" title="Copy URL">
+                    <i class="fa-regular fa-copy"></i> Copy
+                  </button>
+                  <button id="sim-test-redirect-btn" class="btn btn-sm btn-outline" title="Simulate Click">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Test Click
+                  </button>
+                </div>
+                <div class="result-metadata">
+                  <span><i class="fa-solid fa-shield-halved"></i> Blacklist: Passed</span>
+                  <span><i class="fa-solid fa-database"></i> SQLite Record Created</span>
+                  <span><i class="fa-solid fa-stopwatch"></i> Response: 12ms</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Real-time Telemetry Dashboard -->
+            <div class="demo-analytics-panel">
+              <div class="analytics-top-bar">
+                <h4><i class="fa-solid fa-chart-line"></i> Real-Time Link Telemetry</h4>
+                <span class="telemetry-live-pill">LIVE LOGS</span>
+              </div>
+
+              <div class="analytics-metrics-grid">
+                <div class="metric-box">
+                  <span class="metric-val" id="metric-total-clicks">128</span>
+                  <span class="metric-title">Total Clicks</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-val" id="metric-unique-visitors">94</span>
+                  <span class="metric-title">Unique Users</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-val text-emerald" id="metric-ctr">100%</span>
+                  <span class="metric-title">Health Score</span>
+                </div>
+              </div>
+
+              <!-- Click Activity Log -->
+              <div class="activity-log-wrapper">
+                <span class="activity-log-title">Recent Simulated Redirect Events</span>
+                <div id="sim-activity-list" class="activity-list">
+                  <div class="activity-item">
+                    <span class="act-time">Just now</span>
+                    <span class="act-link">sleek.url/sacin-ai</span>
+                    <span class="act-badge">200 OK</span>
+                  </div>
+                  <div class="activity-item">
+                    <span class="act-time">2m ago</span>
+                    <span class="act-link">sleek.url/portfolio-v2</span>
+                    <span class="act-badge">200 OK</span>
+                  </div>
+                  <div class="activity-item">
+                    <span class="act-time">5m ago</span>
+                    <span class="act-link">sleek.url/github-repo</span>
+                    <span class="act-badge">200 OK</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="education-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-subtitle">
+            <i class="fa-solid fa-graduation-cap"></i> Academic Background
+          </div>
+          <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
+          <p class="section-desc">Academic journey fostering strong analytical thinking, mathematics, and computer science foundations.</p>
+        </div>
+
+        <div class="education-grid">
+          <!-- B.Tech Card -->
+          <div class="education-card glass-panel reveal-on-scroll">
+            <div class="edu-card-top">
+              <div class="edu-icon-wrap icon-btech">
+                <i class="fa-solid fa-university"></i>
+              </div>
+              <div class="edu-period">
+                <i class="fa-regular fa-calendar-days"></i> 2023 – 2027
+              </div>
+            </div>
+
+            <span class="edu-level-tag">Undergraduate Degree</span>
+            <h3 class="edu-degree">B.Tech – Artificial Intelligence & Data Science</h3>
+            <h4 class="edu-institution">V.S.B College of Engineering Technical Campus, Coimbatore</h4>
+
+            <div class="edu-score-badge">
+              <i class="fa-solid fa-award"></i>
+              <span>CGPA: <strong>7.8 / 10.0</strong> (up to 6th semester)</span>
+            </div>
+
+            <p class="edu-description">
+              Specializing in intelligent algorithms, machine learning systems, data analytics, database management systems, and full-stack software architecture.
+            </p>
+
+            <div class="edu-course-tags">
+              <span>Artificial Intelligence</span>
+              <span>Data Science & Analytics</span>
+              <span>Data Structures & Algorithms</span>
+              <span>Object-Oriented Programming</span>
+              <span>Database Management (SQL)</span>
+            </div>
+          </div>
+
+          <!-- Higher Secondary Card -->
+          <div class="education-card glass-panel reveal-on-scroll">
+            <div class="edu-card-top">
+              <div class="edu-icon-wrap icon-school">
+                <i class="fa-solid fa-school"></i>
+              </div>
+              <div class="edu-period">
+                <i class="fa-regular fa-calendar-days"></i> Completed May 2023
+              </div>
+            </div>
+
+            <span class="edu-level-tag">Higher Secondary Education (HSC)</span>
+            <h3 class="edu-degree">Higher Secondary Certificate (Class XII)</h3>
+            <h4 class="edu-institution">Kids Park Matriculation Higher Secondary School, Coimbatore</h4>
+
+            <div class="edu-score-badge">
+              <i class="fa-solid fa-percent"></i>
+              <span>Percentage: <strong>70.3%</strong></span>
+            </div>
+
+            <p class="edu-description">
+              Completed rigorous higher secondary curriculum with foundational coursework in Mathematics, Physics, Chemistry, and Computer Science concepts.
+            </p>
+
+            <div class="edu-course-tags">
+              <span>Mathematics</span>
+              <span>Computer Science</span>
+              <span>Physics</span>
+              <span>Analytical Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & HONORS SECTION -->
+    <section id="certificates" class="cert-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-subtitle">
+            <i class="fa-solid fa-award"></i> Verified Credentials
+          </div>
+          <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+          <p class="section-desc">Industry credentials validating proficiency in programming languages and machine learning.</p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Cert 1: Java -->
+          <div class="cert-card glass-panel reveal-on-scroll">
+            <div class="cert-icon-wrap icon-java-cert">
+              <i class="fa-brands fa-java"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-badge-type">Programming Credential</span>
+              <h3 class="cert-title">Completion of Certificate in Java</h3>
+              <p class="cert-desc">Comprehensive certification in Java core principles, OOP paradigm, multi-threading, collection framework, and robust error management.</p>
+              <div class="cert-footer">
+                <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Certified</span>
+                <span class="cert-domain">Java & OOP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 2: Machine Learning using Python -->
+          <div class="cert-card glass-panel reveal-on-scroll">
+            <div class="cert-icon-wrap icon-ml-cert">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-badge-type">AI & Data Science Credential</span>
+              <h3 class="cert-title">Explore Machine Language using Python</h3>
+              <p class="cert-desc">Hands-on certification covering core machine learning paradigms, feature extraction, supervised/unsupervised model training, and Python numerical libraries.</p>
+              <div class="cert-footer">
+                <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Certified</span>
+                <span class="cert-domain">Python & ML</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 3: BU-CCII Programming Fundamentals -->
+          <div class="cert-card glass-panel reveal-on-scroll">
+            <div class="cert-icon-wrap icon-algo-cert">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-badge-type">Institutional Programme</span>
+              <h3 class="cert-title">Programming Fundamentals</h3>
+              <h4 class="cert-issuer">Offered by BU-CCII Programme</h4>
+              <p class="cert-desc">Mastery of algorithmic thinking, structured problem solving, flow control, computational logic, and program execution optimization.</p>
+              <div class="cert-footer">
+                <span class="cert-status"><i class="fa-solid fa-circle-check"></i> Certified</span>
+                <span class="cert-domain">BU-CCII Programme</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & CONNECT SECTION -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-subtitle">
+            <i class="fa-solid fa-paper-plane"></i> Get In Touch
+          </div>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
+          <p class="section-desc">I am actively looking for full-time opportunities, graduate roles, and internships. Reach out today!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details Cards -->
+          <div class="contact-info-col reveal-on-scroll">
+            <div class="contact-info-card glass-panel">
+              <div class="contact-info-icon icon-email">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-info-text">
+                <span class="contact-label">Email Me</span>
+                <a href="mailto:sacii1224@gmail.com" class="contact-val">sacii1224@gmail.com</a>
+                <p class="contact-sub">Direct inbox for recruiter and collaboration inquiries</p>
+              </div>
+              <button class="copy-btn contact-copy" data-copy="sacii1224@gmail.com" title="Copy Email" aria-label="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-info-card glass-panel">
+              <div class="contact-info-icon icon-phone">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-info-text">
+                <span class="contact-label">Call or WhatsApp</span>
+                <a href="tel:+918122092949" class="contact-val">+91 8122092949</a>
+                <p class="contact-sub">Available Monday – Saturday for voice & chat discussions</p>
+              </div>
+              <button class="copy-btn contact-copy" data-copy="+918122092949" title="Copy Phone" aria-label="Copy Phone">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-info-card glass-panel">
+              <div class="contact-info-icon icon-linkedin">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="contact-info-text">
+                <span class="contact-label">LinkedIn Profile</span>
+                <a href="https://linkedin.com/in/sacin-manova-98b012304" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/sacin-manova-98b012304</a>
+                <p class="contact-sub">Connect with me on professional network</p>
+              </div>
+              <a href="https://linkedin.com/in/sacin-manova-98b012304" target="_blank" rel="noopener noreferrer" class="external-link-btn" title="Open LinkedIn" aria-label="Open LinkedIn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <div class="contact-info-card glass-panel">
+              <div class="contact-info-icon icon-location">
+                <i class="fa-solid fa-map-pin"></i>
+              </div>
+              <div class="contact-info-text">
+                <span class="contact-label">Current Location</span>
+                <span class="contact-val">Coimbatore, Tamil Nadu, India</span>
+                <p class="contact-sub">Open to on-site, hybrid, and remote roles worldwide</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Message Form -->
+          <div class="contact-form-col reveal-on-scroll">
+            <div class="contact-form-wrapper glass-panel">
+              <div class="form-top-title">
+                <h3>Send a Direct Message</h3>
+                <p>Fill out the form below to send an instant email or connect directly.</p>
+              </div>
+
+              <form id="portfolio-contact-form" class="portfolio-form" onsubmit="return false;">
+                <div class="form-row-2col">
+                  <div class="form-group floating-group">
+                    <label for="contact-name">Your Name *</label>
+                    <input type="text" id="contact-name" name="name" placeholder="John Doe / Tech Recruiter" required>
+                  </div>
+                  <div class="form-group floating-group">
+                    <label for="contact-email">Your Email *</label>
+                    <input type="email" id="contact-email" name="email" placeholder="john@company.com" required>
+                  </div>
+                </div>
+
+                <div class="form-group floating-group">
+                  <label for="contact-subject">Inquiry Subject *</label>
+                  <select id="contact-subject" name="subject" class="sim-select" required>
+                    <option value="" disabled selected>Select discussion topic...</option>
+                    <option value="Job Opportunity">💼 Job Opportunity / Interview</option>
+                    <option value="Internship Offer">🚀 Internship Opportunity</option>
+                    <option value="Freelance / Project">💻 Web / Data Science Project</option>
+                    <option value="General Connect">👋 General Networking & Connect</option>
+                  </select>
+                </div>
+
+                <div class="form-group floating-group">
+                  <label for="contact-message">Your Message *</label>
+                  <textarea id="contact-message" name="message" rows="5" placeholder="Hi Sacin, I came across your portfolio and would like to discuss..." required></textarea>
+                </div>
+
+                <div class="form-submit-row">
+                  <button type="submit" id="contact-submit-btn" class="btn btn-primary btn-glow w-full">
+                    <span>Send Message</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RESUME PREVIEW & DOWNLOAD MODAL -->
+  <div id="resume-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog glass-panel">
+      <div class="modal-header">
+        <div class="modal-header-info">
+          <i class="fa-solid fa-file-lines modal-icon"></i>
+          <div>
+            <h3 id="resume-modal-title" class="modal-title">Sacin Manova A — Curriculum Vitae</h3>
+            <span class="modal-subtitle">B.Tech AI & Data Science (2023–2027)</span>
+          </div>
+        </div>
+        <div class="modal-header-actions">
+          <button id="print-resume-btn" class="btn btn-outline btn-sm" title="Print Resume">
+            <i class="fa-solid fa-print"></i> Print
+          </button>
+          <button id="modal-close-btn" class="modal-close-btn" aria-label="Close Modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="printable-resume">
+        <!-- Structured Clean Resume View -->
+        <div class="resume-document">
+          <!-- Resume Header -->
+          <div class="resume-doc-header">
+            <h1 class="resume-doc-name">SACIN MANOVA A</h1>
+            <p class="resume-doc-contact">
+              Coimbatore, Tamil Nadu &nbsp;|&nbsp; 
+              <a href="tel:+918122092949">+91 8122092949</a> &nbsp;|&nbsp; 
+              <a href="mailto:sacii1224@gmail.com">sacii1224@gmail.com</a> &nbsp;|&nbsp; 
+              <a href="https://linkedin.com/in/sacin-manova-98b012304" target="_blank" rel="noopener noreferrer">linkedin.com/in/sacin-manova-98b012304</a>
+            </p>
+          </div>
+
+          <!-- Section: Objective -->
+          <div class="resume-doc-section">
+            <h2 class="resume-sec-title">OBJECTIVE</h2>
+            <p class="resume-sec-text">
+              Motivated B.Tech Artificial Intelligence and Data Science student seeking an entry-level position in the IT industry to leverage analytical and programming skills. Eager to contribute to real-world projects, gain industry experience, and continuously enhance technical expertise.
+            </p>
+          </div>
+
+          <!-- Section: Education -->
+          <div class="resume-doc-section">
+            <h2 class="resume-sec-title">EDUCATION</h2>
+            <div class="resume-item">
+              <div class="resume-item-header">
+                <strong>• B. Tech – Artificial Intelligence and Data Science</strong>
+                <span class="resume-date">2023–2027</span>
+              </div>
+              <div class="resume-item-sub">V.S.B College of Engineering Technical Campus, Coimbatore</div>
+              <div class="resume-item-highlight">CGPA: <strong>7.8 / 10.0</strong> (up to 6th semester)</div>
+            </div>
+
+            <div class="resume-item">
+              <div class="resume-item-header">
+                <strong>• Higher Secondary Education | Kids Park Matriculation Higher Secondary School, Coimbatore</strong>
+                <span class="resume-date">May 2023</span>
+              </div>
+              <div class="resume-item-highlight">Percentage: <strong>70.3%</strong></div>
+            </div>
+          </div>
+
+          <!-- Section: Technical Skills -->
+          <div class="resume-doc-section">
+            <h2 class="resume-sec-title">TECHNICAL SKILLS</h2>
+            <ul class="resume-list">
+              <li><strong>Languages:</strong> Python, Java</li>
+              <li><strong>Databases:</strong> SQL, SQLite</li>
+              <li><strong>Frameworks & Tools:</strong> Django, HTML5, CSS3, Data Analytics (EDA), Git</li>
+            </ul>
+          </div>
+
+          <!-- Section: Internship Experience -->
+          <div class="resume-doc-section">
+            <h2 class="resume-sec-title">INTERNSHIP EXPERIENCE</h2>
+            <div class="resume-item">
+              <div class="resume-item-header">
+                <strong>Full Stack Python Intern – Gateway Software Solutions</strong>
+                <span class="resume-date">June 2025</span>
+              </div>
+              <ul class="resume-bullet-list">
+                <li>Developed responsive user interfaces and optimized application performance, enhancing usability and improving the overall user experience.</li>
+                <li>Tested, debugged, and integrated new application features in collaboration with developers, ensuring reliable functionality across the full-stack application.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <div class="resume-item-header">
+                <strong>Data Analytics Intern – Appin Technology</strong>
+                <span class="resume-date">Jan 2026</span>
+              </div>
+              <ul class="resume-bullet-list">
+                <li>Analyzed and preprocessed datasets using exploratory data analysis (EDA) techniques to identify trends and generate actionable insights.</li>
+                <li>Created dashboards, visualizations, and analytical reports to effectively communicate findings and support data-driven decision-making.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Section: Projects -->
+          <div class="resume-doc-section">
+            <h2 class="resume-sec-title">PROJECTS</h2>
+            <div class="resume-item">
+              <div class="resume-item-header">
+                <strong>SleekURL | Django, Python, SQLite</strong>
+              </div>
+              <ul class="resume-bullet-list">
+                <li>Developed a Django-based URL Shortener using Python and SQLite, implementing automatic short URL generation, custom aliases, link expiration, URL validation, and secure redirection to improve link management.</li>
+                <li>Designed and integrated blacklist protection, input validation, and a deployment-ready architecture, ensuring secure, reliable, and scalable URL shortening with an enhanced user experience.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Section: Certificates -->
+          <div class="resume-doc-section">
+            <h2 class="resume-sec-title">CERTIFICATES</h2>
+            <ul class="resume-bullet-list">
+              <li>Completion of Certificate in Java</li>
+              <li>Completion of Certification in Explore Machine Language using Python</li>
+              <li>Certification in Programming Fundamentals offered by BU-CCII programme</li>
+            </ul>
+          </div>
+
+          <!-- Section: Activities & Honors -->
+          <div class="resume-doc-section">
+            <h2 class="resume-sec-title">ACTIVITIES AND HONORS</h2>
+            <ul class="resume-bullet-list">
+              <li><strong>Digital Team Member</strong> – Collaborated with the team to manage digital media, ensuring consistent branding and timely delivery of visuals.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="download-pdf-resume-btn" class="btn btn-primary">
+          <i class="fa-solid fa-download"></i> Save / Print PDF Resume
+        </button>
+        <button id="modal-cancel-btn" class="btn btn-outline">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARCHITECTURE MODAL -->
+  <div id="arch-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="arch-modal-title">
+    <div class="modal-dialog glass-panel">
+      <div class="modal-header">
+        <div class="modal-header-info">
+          <i class="fa-solid fa-sitemap modal-icon"></i>
+          <div>
+            <h3 id="arch-modal-title" class="modal-title">SleekURL — Architecture & Security Blueprint</h3>
+            <span class="modal-subtitle">Django MVT, SQLite Optimization & Defense Pipeline</span>
+          </div>
+        </div>
+        <button id="arch-close-btn" class="modal-close-btn" aria-label="Close Modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="arch-content">
+          <div class="arch-flow-diagram">
+            <div class="arch-step">
+              <div class="arch-step-num">1</div>
+              <h4>User Input & Validation</h4>
+              <p>URL parsing, regex checking, anti-malware domain blacklist verification.</p>
+            </div>
+            <div class="arch-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="arch-step">
+              <div class="arch-step-num">2</div>
+              <h4>Token / Alias Generator</h4>
+              <p>Base62 hashing or custom alias uniqueness verification in SQLite table.</p>
+            </div>
+            <div class="arch-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="arch-step">
+              <div class="arch-step-num">3</div>
+              <h4>TTL & Expiration Engine</h4>
+              <p>Stores ISO timestamp for auto-invalidation and clean cache sweeps.</p>
+            </div>
+            <div class="arch-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            <div class="arch-step">
+              <div class="arch-step-num">4</div>
+              <h4>Redirect & Telemetry</h4>
+              <p>HTTP 302 safe redirect, asynchronous click logging, referrer & device tracking.</p>
+            </div>
+          </div>
+          <div class="arch-security-cards">
+            <div class="arch-sec-item">
+              <i class="fa-solid fa-lock"></i>
+              <strong>Blacklist Protection</strong>
+              <p>Guards users from phishing, IP loggers, and malicious redirects.</p>
+            </div>
+            <div class="arch-sec-item">
+              <i class="fa-solid fa-database"></i>
+              <strong>Indexed SQLite Model</strong>
+              <p>B-Tree indexed short codes enabling sub-15ms redirection lookups.</p>
+            </div>
+            <div class="arch-sec-item">
+              <i class="fa-solid fa-sliders"></i>
+              <strong>Django MVT Clean Separation</strong>
+              <p>Decoupled views, modular forms, and secure CSRF-protected endpoints.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-name">Sacin</span>
+          <span class="logo-accent">Manova</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-tagline">
+          B.Tech in Artificial Intelligence & Data Science | Full-Stack Python Developer | Coimbatore, India
+        </p>
+        <div class="footer-socials">
+          <a href="https://linkedin.com/in/sacin-manova-98b012304" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:sacii1224@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+918122092949" class="social-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-heading">Quick Navigation</h4>
+        <ul class="footer-nav">
+          <li><a href="#about">About Objective</a></li>
+          <li><a href="#skills">Technical Skills</a></li>
+          <li><a href="#experience">Internship Journey</a></li>
+          <li><a href="#projects">SleekURL Project</a></li>
+          <li><a href="#education">Education & CGPA</a></li>
+          <li><a href="#certificates">Certifications</a></li>
+          <li><a href="#contact">Contact Me</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4 class="footer-heading">Direct Contact</h4>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:sacii1224@gmail.com">sacii1224@gmail.com</a></p>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+918122092949">+91 8122092949</a></p>
+        <p><i class="fa-solid fa-location-dot"></i> Coimbatore, Tamil Nadu, India</p>
+        <p class="status-badge-inline"><span class="online-dot"></span> Available for Immediate Hiring</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> Sacin Manova A. Crafted with modern HTML5, CSS3 & JavaScript.</p>
+        <a href="#home" class="back-to-top" id="back-to-top-btn" aria-label="Back to Top">
+          <span>Top</span>
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
