@@ -833,6 +833,7 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 15%;
   transition: transform 0.5s ease;
 }
 
@@ -2149,8 +2150,14 @@ h1, h2, h3, h4, h5, h6 {
 
 .icon-email { background: rgba(99, 102, 241, 0.12); color: var(--primary); }
 .icon-phone { background: rgba(16, 185, 129, 0.12); color: var(--emerald); }
+.icon-github { background: rgba(255, 255, 255, 0.12); color: #f8fafc; }
 .icon-linkedin { background: rgba(10, 102, 194, 0.15); color: #0a66c2; }
 .icon-location { background: rgba(245, 158, 11, 0.12); color: var(--amber); }
+
+[data-theme="light"] .icon-github {
+  background: rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+}
 
 .contact-info-text {
   flex: 1;
