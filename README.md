@@ -3,9 +3,9 @@
 An ultra-modern, interactive personal portfolio website for **Sacin Manova A** (B.Tech in Artificial Intelligence & Data Science, Full-Stack Python Developer, Data Analytics Specialist).
 
 🌐 **Live Demo & Features**:
-- **Interactive SleekURL Simulator**: Live URL shortener demonstration playground with real-time click telemetry.
+- **Featured Project Showcase**: SleekURL intelligent URL shortener architecture & highlights.
 - **Tech Stack**: HTML5, Vanilla CSS3 (Glassmorphism & Neon theme), JavaScript (ES6+).
-- **Responsive & Accessible**: Optimized for mobile, tablet, and desktop viewports.
+- **Responsive & Accessible**: Fully responsive layout tailored for mobile, tablet, laptop, and 4K viewports.
 - **Theme Switcher**: Dark & Light mode toggle with local storage persistence.
 - **Resume Modal**: In-browser CV viewer with 1-click printable PDF layout.
 
@@ -18,10 +18,10 @@ An ultra-modern, interactive personal portfolio website for **Sacin Manova A** (
 ├── css/
 │   └── style.css           # Styling system, theme tokens & responsive rules
 ├── js/
-│   └── main.js             # Canvas particles, typewriter & simulator logic
+│   └── main.js             # Canvas particles, typewriter & UI interactions
 └── assets/
     └── images/
-        ├── avatar.jpg      # Developer avatar illustration
+        ├── Sacii.jpeg      # Developer photo
         └── sleekurl.jpg    # SleekURL project showcase graphic
 ```
 

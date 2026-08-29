@@ -261,106 +261,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --------------------------------------------------------------------------
-  // 8. INTERACTIVE LIVE SLEEKURL SIMULATOR
+  // 8. UTILITIES & HELPERS
   // --------------------------------------------------------------------------
-  const simForm = document.getElementById('simulator-form');
-  const simLongUrl = document.getElementById('sim-long-url');
-  const simCustomAlias = document.getElementById('sim-custom-alias');
-  const simResultBox = document.getElementById('sim-result-box');
-  const simResultUrl = document.getElementById('sim-result-url');
-  const simCopyResultBtn = document.getElementById('sim-copy-result-btn');
-  const simTestRedirectBtn = document.getElementById('sim-test-redirect-btn');
-  const simResetBtn = document.getElementById('sim-reset-btn');
-
-  const metricTotalClicks = document.getElementById('metric-total-clicks');
-  const metricUniqueVisitors = document.getElementById('metric-unique-visitors');
-  const simActivityList = document.getElementById('sim-activity-list');
-
-  let clickCount = 128;
-  let uniqueVisitorsCount = 94;
-
-  if (simForm) {
-    simForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const longUrl = simLongUrl.value.trim();
-      let alias = simCustomAlias.value.trim();
-
-      if (!longUrl) {
-        showToast('Please enter a valid destination URL', 'warning');
-        return;
-      }
-
-      // Basic Blacklist check demonstration
-      const maliciousKeywords = ['phishing', 'malware', 'hack', 'steal', 'spam'];
-      const hasMalware = maliciousKeywords.some(kw => longUrl.toLowerCase().includes(kw));
-      if (hasMalware) {
-        showToast('Blacklist Defense Triggered: Malicious pattern detected!', 'error');
-        return;
-      }
-
-      // Generate random slug if alias is empty
-      if (!alias) {
-        const chars = 'abcdefghijklmnopqrstuvwxyz0123456789';
-        alias = Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
-      } else {
-        // Clean alias slug
-        alias = alias.toLowerCase().replace(/[^a-z0-9_-]/g, '-');
-      }
-
-      const generatedShortUrl = `https://sleek.url/${alias}`;
-      simResultUrl.value = generatedShortUrl;
-      simResultBox.classList.remove('hidden');
-
-      showToast(`Short URL Created: ${generatedShortUrl}`, 'success');
-
-      // Add to activity list
-      addSimActivity(alias);
-    });
-
-    if (simResetBtn) {
-      simResetBtn.addEventListener('click', () => {
-        simLongUrl.value = 'https://linkedin.com/in/sacin-manova-98b012304';
-        simCustomAlias.value = 'sacin-ai';
-        simResultBox.classList.add('hidden');
-        showToast('Simulator reset to defaults', 'info');
-      });
-    }
-
-    if (simCopyResultBtn) {
-      simCopyResultBtn.addEventListener('click', () => {
-        copyToClipboard(simResultUrl.value, 'Short URL copied to clipboard!');
-      });
-    }
-
-    if (simTestRedirectBtn) {
-      simTestRedirectBtn.addEventListener('click', () => {
-        clickCount++;
-        uniqueVisitorsCount += (Math.random() > 0.4 ? 1 : 0);
-        if (metricTotalClicks) metricTotalClicks.textContent = clickCount;
-        if (metricUniqueVisitors) metricUniqueVisitors.textContent = uniqueVisitorsCount;
-
-        const alias = simCustomAlias.value.trim() || 'sacin-ai';
-        addSimActivity(alias);
-
-        showToast(`Simulated Click Logged! HTTP 302 Redirecting to ${simLongUrl.value.substring(0, 30)}...`, 'success');
-      });
-    }
-  }
-
-  function addSimActivity(alias) {
-    if (!simActivityList) return;
-    const newActivity = document.createElement('div');
-    newActivity.className = 'activity-item';
-    newActivity.innerHTML = `
-      <span class="act-time">Just now</span>
-      <span class="act-link">sleek.url/${alias}</span>
-      <span class="act-badge">200 OK</span>
-    `;
-    simActivityList.prepend(newActivity);
-    if (simActivityList.children.length > 5) {
-      simActivityList.removeChild(simActivityList.lastChild);
-    }
-  }
 
   // --------------------------------------------------------------------------
   // 9. COPY TO CLIPBOARD HANDLERS
@@ -394,6 +296,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // --------------------------------------------------------------------------
   const resumeModal = document.getElementById('resume-modal');
   const resumeModalBtn = document.getElementById('resume-modal-btn');
+  const heroResumeBtn = document.getElementById('hero-resume-btn');
   const mobileViewCvBtn = document.getElementById('mobile-view-cv-btn');
   const modalCloseBtn = document.getElementById('modal-close-btn');
   const modalCancelBtn = document.getElementById('modal-cancel-btn');
@@ -419,6 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (resumeModalBtn) resumeModalBtn.addEventListener('click', () => openModal(resumeModal));
+  if (heroResumeBtn) heroResumeBtn.addEventListener('click', () => openModal(resumeModal));
   if (mobileViewCvBtn) mobileViewCvBtn.addEventListener('click', () => openModal(resumeModal));
   if (modalCloseBtn) modalCloseBtn.addEventListener('click', () => closeModal(resumeModal));
   if (modalCancelBtn) modalCancelBtn.addEventListener('click', () => closeModal(resumeModal));

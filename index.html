@@ -12,7 +12,7 @@
   <meta property="og:title" content="Sacin Manova A | AI & Data Science Portfolio">
   <meta property="og:description" content="Motivated B.Tech Artificial Intelligence and Data Science student & Full-Stack Python Developer. Check out projects like SleekURL, analytics work, and experience.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/avatar.jpg">
+  <meta property="og:image" content="assets/images/Sacii.jpeg">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,7 @@
       <span class="announcement-text">
         <strong>Open for Opportunities:</strong> Seeking Entry-Level IT Roles & Internships in AI, Data Science & Full-Stack Development
       </span>
-      <a href="#contact" class="announcement-cta">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="#contact" class="announcement-cta">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
     </div>
   </aside>
 
@@ -105,14 +105,17 @@
         <li><a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user"></i> About</a></li>
         <li><a href="#skills" class="mobile-nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
         <li><a href="#experience" class="mobile-nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
-        <li><a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-layer-group"></i> Projects & Demo</a></li>
+        <li><a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-layer-group"></i> Projects</a></li>
         <li><a href="#education" class="mobile-nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
         <li><a href="#certificates" class="mobile-nav-link"><i class="fa-solid fa-certificate"></i> Certifications</a></li>
-        <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-envelope"></i> Contact Me</a></li>
+        <li><a href="#contact" class="mobile-nav-link highlight-hire-link"><i class="fa-solid fa-user-plus"></i> Hire Me</a></li>
       </ul>
       <div class="mobile-drawer-footer">
-        <button class="btn btn-primary w-full" id="mobile-view-cv-btn">
-          <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+        <a href="#contact" class="btn btn-primary w-full mobile-drawer-hire-btn">
+          <i class="fa-solid fa-paper-plane"></i> Hire Sacin Manova
+        </a>
+        <button class="btn btn-outline w-full" id="mobile-view-cv-btn" style="margin-top: 0.5rem;">
+          <i class="fa-solid fa-file-arrow-down"></i> View Resume
         </button>
       </div>
     </div>
@@ -162,15 +165,15 @@
 
           <!-- Hero Actions -->
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary btn-glow">
+            <a href="#contact" class="btn btn-primary btn-glow hire-btn-hero">
+              <i class="fa-solid fa-paper-plane"></i> Hire Me
+            </a>
+            <a href="#projects" class="btn btn-secondary">
               <i class="fa-solid fa-rocket"></i> View Projects
             </a>
-            <a href="#demo-section" class="btn btn-secondary">
-              <i class="fa-solid fa-laptop-code"></i> Live SleekURL Demo
-            </a>
-            <a href="#contact" class="btn btn-outline">
-              <i class="fa-solid fa-paper-plane"></i> Contact Me
-            </a>
+            <button id="hero-resume-btn" class="btn btn-outline">
+              <i class="fa-solid fa-file-arrow-down"></i> View Resume
+            </button>
           </div>
 
           <!-- Social Quick Links -->
@@ -203,10 +206,10 @@
                 <span class="avatar-terminal-title">sacin_manova.py</span>
               </div>
               <div class="avatar-image-wrapper">
-                <img src="assets/images/avatar.jpg" alt="Sacin Manova A - AI & Data Science Engineer" class="avatar-image" loading="eager">
-                <div class="avatar-status-pill">
-                  <span class="online-dot"></span> Available for Hiring
-                </div>
+                <img src="assets/images/Sacii.jpeg" alt="Sacin Manova A - AI & Data Science Engineer" class="avatar-image" loading="eager">
+                <a href="#contact" class="avatar-status-pill" title="Click to Hire Sacin Manova">
+                  <span class="online-dot"></span> Available for Hiring <i class="fa-solid fa-arrow-right"></i>
+                </a>
               </div>
               <!-- Floating Skill Badges -->
               <div class="floating-badge badge-python" style="--delay: 0s;">
@@ -684,7 +687,7 @@
       </div>
     </section>
 
-    <!-- PROJECTS SECTION & LIVE SLEEKURL SIMULATOR -->
+    <!-- PROJECTS SECTION -->
     <section id="projects" class="projects-section section-padding">
       <div class="container">
         <div class="section-header text-center reveal-on-scroll">
@@ -760,136 +763,12 @@
               </div>
 
               <div class="project-actions-row">
-                <a href="#demo-section" class="btn btn-primary">
-                  <i class="fa-solid fa-play"></i> Test Interactive Simulator
-                </a>
-                <button class="btn btn-outline" id="view-sleekurl-arch-btn">
+                <button class="btn btn-primary btn-glow" id="view-sleekurl-arch-btn">
                   <i class="fa-solid fa-network-wired"></i> Architecture Overview
                 </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- INTERACTIVE LIVE SLEEKURL SIMULATOR PLAYGROUND -->
-        <div id="demo-section" class="interactive-demo-wrapper glass-panel reveal-on-scroll">
-          <div class="demo-header">
-            <div class="demo-header-left">
-              <span class="demo-badge"><i class="fa-solid fa-bolt"></i> Interactive Live Simulator</span>
-              <h3 class="demo-title">Test the SleekURL Engine Right Here</h3>
-              <p class="demo-subtitle">Experience how the shortener generates aliases, validates domains, and logs real-time click telemetry.</p>
-            </div>
-            <div class="demo-header-right">
-              <span class="engine-status"><span class="pulse-online"></span> Django Engine: Active</span>
-            </div>
-          </div>
-
-          <div class="demo-body-grid">
-            <!-- Left: Shortener Form -->
-            <div class="demo-form-panel">
-              <form id="simulator-form" onsubmit="return false;">
-                <div class="form-group">
-                  <label for="sim-long-url"><i class="fa-solid fa-globe"></i> Destination URL (Long Link)</label>
-                  <div class="input-with-icon">
-                    <input type="url" id="sim-long-url" placeholder="https://example.com/very-long-article-or-portfolio-link" value="https://linkedin.com/in/sacin-manova-98b012304" required>
-                  </div>
-                </div>
-
-                <div class="form-row-2col">
-                  <div class="form-group">
-                    <label for="sim-custom-alias"><i class="fa-solid fa-pen-fancy"></i> Custom Alias (Optional)</label>
-                    <div class="input-prefix-wrapper">
-                      <span class="input-prefix">sleek.url/</span>
-                      <input type="text" id="sim-custom-alias" placeholder="sacin-linkedin" value="sacin-ai">
-                    </div>
-                  </div>
-
-                  <div class="form-group">
-                    <label for="sim-expiry"><i class="fa-solid fa-hourglass-half"></i> Expiration TTL</label>
-                    <select id="sim-expiry" class="sim-select">
-                      <option value="never">Never (Permanent)</option>
-                      <option value="24h">24 Hours</option>
-                      <option value="7d">7 Days</option>
-                      <option value="30d">30 Days</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div class="demo-btn-row">
-                  <button type="submit" id="sim-generate-btn" class="btn btn-primary btn-glow">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i> Shorten & Secure Link
-                  </button>
-                  <button type="button" id="sim-reset-btn" class="btn btn-secondary">
-                    <i class="fa-solid fa-rotate-left"></i> Reset
-                  </button>
-                </div>
-              </form>
-
-              <!-- Simulator Result Box -->
-              <div id="sim-result-box" class="sim-result-box hidden">
-                <div class="result-success-header">
-                  <i class="fa-solid fa-circle-check"></i>
-                  <span>Short Link Generated Successfully!</span>
-                </div>
-                <div class="result-url-bar">
-                  <input type="text" id="sim-result-url" readonly value="https://sleek.url/sacin-ai">
-                  <button id="sim-copy-result-btn" class="btn btn-sm btn-primary" title="Copy URL">
-                    <i class="fa-regular fa-copy"></i> Copy
-                  </button>
-                  <button id="sim-test-redirect-btn" class="btn btn-sm btn-outline" title="Simulate Click">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Test Click
-                  </button>
-                </div>
-                <div class="result-metadata">
-                  <span><i class="fa-solid fa-shield-halved"></i> Blacklist: Passed</span>
-                  <span><i class="fa-solid fa-database"></i> SQLite Record Created</span>
-                  <span><i class="fa-solid fa-stopwatch"></i> Response: 12ms</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right: Real-time Telemetry Dashboard -->
-            <div class="demo-analytics-panel">
-              <div class="analytics-top-bar">
-                <h4><i class="fa-solid fa-chart-line"></i> Real-Time Link Telemetry</h4>
-                <span class="telemetry-live-pill">LIVE LOGS</span>
-              </div>
-
-              <div class="analytics-metrics-grid">
-                <div class="metric-box">
-                  <span class="metric-val" id="metric-total-clicks">128</span>
-                  <span class="metric-title">Total Clicks</span>
-                </div>
-                <div class="metric-box">
-                  <span class="metric-val" id="metric-unique-visitors">94</span>
-                  <span class="metric-title">Unique Users</span>
-                </div>
-                <div class="metric-box">
-                  <span class="metric-val text-emerald" id="metric-ctr">100%</span>
-                  <span class="metric-title">Health Score</span>
-                </div>
-              </div>
-
-              <!-- Click Activity Log -->
-              <div class="activity-log-wrapper">
-                <span class="activity-log-title">Recent Simulated Redirect Events</span>
-                <div id="sim-activity-list" class="activity-list">
-                  <div class="activity-item">
-                    <span class="act-time">Just now</span>
-                    <span class="act-link">sleek.url/sacin-ai</span>
-                    <span class="act-badge">200 OK</span>
-                  </div>
-                  <div class="activity-item">
-                    <span class="act-time">2m ago</span>
-                    <span class="act-link">sleek.url/portfolio-v2</span>
-                    <span class="act-badge">200 OK</span>
-                  </div>
-                  <div class="activity-item">
-                    <span class="act-time">5m ago</span>
-                    <span class="act-link">sleek.url/github-repo</span>
-                    <span class="act-badge">200 OK</span>
-                  </div>
-                </div>
+                <a href="https://github.com/Sacii04" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <i class="fa-brands fa-github"></i> View Source Code
+                </a>
               </div>
             </div>
           </div>
