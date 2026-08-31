@@ -3,7 +3,7 @@
 An ultra-modern, interactive personal portfolio website for **Sacin Manova A** (B.Tech in Artificial Intelligence & Data Science, Full-Stack Python Developer, Data Analytics Specialist).
 
 🌐 **Live Demo & Features**:
-- **Portfolio link**: https://sacinmanova-portfolio-ecde1z8r9-sacin-manova.vercel.app/
+- **Portfolio link**: https://sacinmanova-portfolio.vercel.app/
 - **Featured Project Showcase**: SleekURL intelligent URL shortener architecture & highlights.
 - **Tech Stack**: HTML5, Vanilla CSS3 (Glassmorphism & Neon theme), JavaScript (ES6+).
 - **Responsive & Accessible**: Fully responsive layout tailored for mobile, tablet, laptop, and 4K viewports.
